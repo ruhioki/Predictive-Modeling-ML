@@ -13,6 +13,9 @@ A browser-based machine learning playground for exploring datasets, training sim
 - Train a regression model using standardized features and gradient descent.
 - Train a classification model using k-nearest neighbors (KNN).
 - Adjust the test split and review model metrics.
+- Inspect a visual actual-versus-predicted chart after training.
+- Run quick data-quality checks for empty cells and duplicate rows.
+- Export held-out evaluation results as a CSV file.
 - Compare actual and predicted values in a results table.
 - Enter feature values to try a prediction.
 - Keep dataset processing in your browser.
@@ -22,8 +25,8 @@ A browser-based machine learning playground for exploring datasets, training sim
 1. Open the live demo, or download/clone this repository.
 2. Open `index.html` in a modern browser.
 3. Load the sample dataset or import a CSV.
-4. Choose the target column and task/model options.
-5. Train the model and inspect the metrics and predictions.
+4. Review the data-quality summary and choose the target column and model options.
+5. Train the model, inspect the metrics and chart, and export the evaluation CSV if needed.
 
 No build step or dependency installation is required.
 
