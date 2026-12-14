@@ -2,6 +2,30 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020"><title>ModelLab | Predictive Modeling</title><meta name="description" content="Train and evaluate machine learning models from CSV data in your browser.">
 <style>
 :root{color-scheme:dark;--bg:#090e1a;--panel:#121b2c;--line:#2a3951;--text:#edf3ff;--muted:#9aaac4;--blue:#77b7ff;--violet:#b29aff;--green:#65dfb0}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#20294a,transparent 40%),var(--bg);font:15px/1.55 Inter,system-ui,Segoe UI,sans-serif;color:var(--text)}button,input,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:#1b2940;color:var(--text);font-weight:700}button:hover{border-color:var(--blue)}button.primary{background:linear-gradient(110deg,#3c83f6,#8062ef);border:0}.wrap{max-width:1160px;padding:22px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.brand{font-size:19px;font-weight:850;display:flex;gap:10px;align-items:center}.logo{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#4a9cff,#9975ff)}.pill{border:1px solid #385079;border-radius:30px;padding:5px 10px;color:#a8c9ff;font-size:11px;letter-spacing:1px}.hero{position:relative;overflow:hidden;border:1px solid #2b3b57;border-radius:24px;padding:34px;background:linear-gradient(120deg,#121e33,#17162e);margin-bottom:18px}.eyebrow{color:#8cbaff;letter-spacing:2px;font-size:12px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-1.8px;margin:12px 0;max-width:700px}.hero h1 span{background:linear-gradient(90deg,#91c9ff,#c5a7ff);color:transparent;background-clip:text}.hero p{color:var(--muted);max-width:650px}.hero svg{position:absolute;width:220px;right:4%;bottom:20px;opacity:.7}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.step,.panel,.metric{border:1px solid var(--line);background:linear-gradient(145deg,#121c2d,#0f1624);border-radius:16px}.step{padding:14px;display:flex;gap:12px;align-items:center}.num{background:#20395b;color:#a4ceff;border-radius:9px;padding:7px 10px;font-weight:800}.step small{display:block;color:var(--muted)}.layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px;align-items:start}.panel{padding:21px;margin-bottom:18px;min-width:0}.panel h2{margin:0;font-size:18px}.sub{font-size:13px;color:var(--muted);margin:4px 0 17px}.label{display:block;font-size:13px;font-weight:700;margin:15px 0 7px;color:#cad7ea}select,input[type=number]{width:100%;padding:11px;background:#0b1220;color:var(--text);border:1px solid #2a3a54;border-radius:10px}input[type=file]{width:100%;color:var(--muted);font-size:13px}.status{font-size:13px;color:var(--muted);margin-top:12px;min-height:20px}.ok{color:var(--green)}.err{color:#ff9ba7}.note{font-size:12px;color:var(--muted);padding:12px;background:#0b1423;border:1px solid #202e44;border-radius:10px;margin-top:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}.metric{padding:13px}.metric span{display:block;color:var(--muted);font-size:12px}.metric strong{font-size:21px;display:block;overflow-wrap:anywhere}.metric small{font-size:11px;color:#a7c7ff}.tablewrap{overflow:auto;max-height:260px;border:1px solid var(--line);border-radius:10px}.chartbox{height:230px;padding:10px;border:1px solid var(--line);border-radius:12px;background:#0b1220;margin:12px 0 16px}.chartbox canvas{width:100%;height:100%;display:block}.tiny{font-size:11px;color:var(--muted)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}th,td{text-align:left;padding:9px 11px;border-bottom:1px solid #253249}th{background:#19263d;position:sticky;top:0;color:#c4d5ef}td{color:#d9e3f3}.hidden{display:none!important}.empty{border:1px dashed #3a4962;padding:25px;text-align:center;color:var(--muted);border-radius:12px}.headrow{display:flex;justify-content:space-between;align-items:center;gap:10px}.badge{background:#15372f;color:#7be6b7;border-radius:30px;padding:5px 9px;font-size:10px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}.prediction{font-size:26px;color:#9bc8ff;font-weight:850;overflow-wrap:anywhere}.footer{text-align:center;padding:18px;color:#7485a1;font-size:12px}@keyframes float{50%{transform:translateY(-8px)}}@keyframes glow{to{opacity:1;transform:translateX(15px) scale(1.1)}}.hero svg{animation:float 5s ease-in-out infinite}.glow{animation:glow 6s ease-in-out infinite alternate}@media(max-width:800px){.layout{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero svg{width:120px;opacity:.25}.hero{padding:25px}.wrap{padding:14px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+
+/* Predictive-Modeling-ML: Portfolio polish layer: restrained motion, clearer focus, and resilient layouts. */
+:root{scroll-behavior:smooth}
+::selection{background:var(--accent, var(--blue, #77b7ff));color:#07101b}
+:focus-visible{outline:2px solid var(--accent, var(--blue, #77b7ff));outline-offset:3px}
+button,a,[role="button"],input,select,textarea{ -webkit-tap-highlight-color:transparent }
+button,a,[role="button"]{transition:transform .22s cubic-bezier(.2,.75,.25,1),border-color .22s,background-color .22s,box-shadow .22s}
+button:hover:not(:disabled),[role="button"]:hover{transform:translateY(-1px)}
+button:active:not(:disabled),[role="button"]:active{transform:translateY(0) scale(.985)}
+@keyframes portfolio-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes portfolio-shimmer{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+.portfolio-progress{position:fixed;inset:0 auto auto 0;height:2px;width:100%;transform:scaleX(var(--page-progress,0));transform-origin:left;background:linear-gradient(90deg,var(--accent,#69a7ff),var(--accent2,#b7a0ff));z-index:9999;pointer-events:none;opacity:.9}
+.portfolio-reveal{animation:portfolio-rise .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--reveal-delay,0ms)}
+@media(hover:hover){
+.card:hover,.panel:hover,.metric:hover,.stat:hover,.step:hover,.mini:hover{border-color:color-mix(in srgb,var(--accent,var(--blue,#69a7ff)) 34%,var(--line,#2a3951));}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto!important}
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
+@media(max-width:640px){
+button,.btn,.pill{min-height:40px}
+}
+
 </style></head><body><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">∿</div>ModelLab <span style="font-weight:500;color:#8193b0">/ ML Studio</span></div><span class="pill">LOCAL · PRIVATE · INTERACTIVE</span></header>
 <section class="hero"><div class="eyebrow">Predictive modeling workspace</div><h1>Turn your data into <span>predictions.</span></h1><p>Train an educational machine-learning baseline, evaluate it on held-out data, and try predictions on new examples. Your CSV stays in your browser.</p><div class="actions"><button class="primary" id="sampleBtn">Explore sample dataset ↗</button><button id="jumpBtn">Use your CSV ↓</button></div><svg viewBox="0 0 240 160" fill="none" aria-hidden="true"><g stroke="#94baff" stroke-opacity=".18"><path d="M5 25H235M5 60H235M5 95H235M5 130H235M35 5V150M75 5V150M115 5V150M155 5V150M195 5V150"/></g><path d="M10 126C45 120 50 95 82 105S125 70 150 78 196 40 230 18" stroke="#8bbdff" stroke-width="3" stroke-linecap="round" stroke-dasharray="260" stroke-dashoffset="260"><animate attributeName="stroke-dashoffset" values="260;0;0" dur="5s" repeatCount="indefinite"/></path><g fill="#b29aff"><circle cx="82" cy="105" r="5"><animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/></circle><circle cx="150" cy="78" r="5"><animate attributeName="r" values="3;6;3" begin=".5s" dur="2s" repeatCount="indefinite"/></circle><circle cx="230" cy="18" r="5"><animate attributeName="r" values="3;6;3" begin="1s" dur="2s" repeatCount="indefinite"/></circle></g><g fill="#8079ed"><rect x="145" y="110" width="14" height="35" rx="3"/><rect x="168" y="91" width="14" height="54" rx="3"/><rect x="191" y="69" width="14" height="76" rx="3"/></g></svg></section>
@@ -26,4 +50,44 @@ function buildInputs(){$('inputs').innerHTML=features.map((h,i)=>'<div class="fi
 function doPredict(){const vals=features.map((h,i)=>Number($('f'+i).value));if(vals.some(v=>!Number.isFinite(v))){$('predResult').textContent='Enter valid numbers for every feature.';$('predResult').classList.remove('hidden');return}const r=headers.map(h=>{const i=features.indexOf(h);return i>=0?String(vals[i]):''}),p=predict(r);$('predResult').innerHTML='<div style="color:var(--muted);font-size:12px">Predicted '+esc(target)+'</div><div class="prediction">'+esc(fmt(p))+'</div><div style="font-size:12px;color:var(--muted)">Estimate from the trained model; not a guarantee of future outcomes.</div>';$('predResult').classList.remove('hidden')}
 function sampleLoad(){load(sample,'Built-in housing sample')}$('loadSample').onclick=sampleLoad;$('sampleBtn').onclick=()=>{sampleLoad();$('dataPanel').scrollIntoView({behavior:'smooth'})};$('jumpBtn').onclick=()=>$('dataPanel').scrollIntoView({behavior:'smooth'});$('csv').onchange=e=>{const f=e.target.files[0];if(f){const rd=new FileReader();rd.onload=()=>load(String(rd.result),f.name);rd.onerror=()=>setStatus('dataStatus','Could not read this file.','err');rd.readAsText(f)}};$('clear').onclick=()=>{headers=[];rows=[];model=null;window.__modelLabResults=null;$('csv').value='';$('stats').innerHTML='';$('quality').textContent='Dataset checks will appear here.';$('preview').innerHTML='';$('target').innerHTML='';$('dataStatus').textContent='No dataset loaded.';$('trainStatus').textContent='Load a dataset to start.';$('eval').classList.add('hidden');$('evalEmpty').classList.remove('hidden');$('predictArea').classList.add('hidden');$('predictEmpty').classList.remove('hidden');$('badge').textContent='NOT TRAINED'};$('train').onclick=train;$('predict').onclick=doPredict;$('exportResults').onclick=exportResults;window.addEventListener('resize',()=>{if(window.__modelLabResults)drawChart(window.__modelLabResults.actual,window.__modelLabResults.pred)});sampleLoad();
 })();
-</script></body></html>
+</script>
+<script>
+(() => {
+  if (window.__portfolioMotionLayer) return;
+  window.__portfolioMotionLayer = true;
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const progress = document.createElement('div');
+  progress.className = 'portfolio-progress';
+  progress.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(progress);
+  let scheduled = false;
+  const updateProgress = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    document.documentElement.style.setProperty('--page-progress', max > 0 ? String(window.scrollY / max) : '0');
+    scheduled = false;
+  };
+  window.addEventListener('scroll', () => {
+    if (!scheduled) { scheduled = true; window.requestAnimationFrame(updateProgress); }
+  }, { passive: true });
+  window.addEventListener('resize', updateProgress, { passive: true });
+  updateProgress();
+
+  const candidates = document.querySelectorAll('section, .card, .panel, .metric, .stat, .step, .mini, .hero');
+  candidates.forEach((el, i) => {
+    if (el.dataset.motionReady) return;
+    el.dataset.motionReady = 'true';
+    el.classList.add('portfolio-reveal');
+    if (!reduceMotion) el.style.setProperty('--reveal-delay', Math.min(i % 5, 4) * 55 + 'ms');
+  });
+
+  // Cmd/Ctrl+K focuses the first useful search field when the app provides one.
+  document.addEventListener('keydown', (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+      const search = document.querySelector('input[type="search"], input[placeholder*="search" i], input[aria-label*="search" i]');
+      if (search) { event.preventDefault(); search.focus(); search.select?.(); }
+    }
+  });
+})();
+</script>
+
+</body></html>
