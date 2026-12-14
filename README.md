@@ -4,7 +4,9 @@
 
 A browser-based machine learning playground for exploring datasets, training simple predictive models, and evaluating their results. Built with plain HTML, CSS, and JavaScript, with no package installation or external ML libraries required.
 
-**[Open ModelLab](https://ruhioki.github.io/Predictive-Modeling-ML/)** · **[View source](https://github.com/ruhioki/Predictive-Modeling-ML)**
+> 🚀 **[LAUNCH THE LIVE APPLICATION → https://ruhioki.github.io/Predictive-Modeling-ML/](https://ruhioki.github.io/Predictive-Modeling-ML/)**
+>
+> 🔗 **[View source code](https://github.com/ruhioki/Predictive-Modeling-ML)**
 
 ## Features
 
